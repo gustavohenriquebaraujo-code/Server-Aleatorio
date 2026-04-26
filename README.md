@@ -1,0 +1,2 @@
+# Server-Aleatorio
+Jogar mine
